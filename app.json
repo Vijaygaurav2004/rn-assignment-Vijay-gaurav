@@ -1,8 +1,9 @@
 {
   "expo": {
-    "name": "todo",
+    "name": "Simple To-Do List",
     "slug": "todo",
     "version": "1.0.0",
+    "description": "A beautiful and functional React Native To-Do list app with persistent storage",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
